@@ -12,13 +12,15 @@ The reading time section at the top of the page is specified by the __h6__ (`###
 ```
 
 
-## CHAPTER TAGS
+## INFORMATIONAL TAGS
 
-The "chapter tags" are informational tags about the chapter's level, requirements, etc. which appear above the title and are enclosed by a black outline. They are specified with __ul__ (`-`) syntax.
+The informational tags provide details about the chapter's level, requirements, etc. which appear above the title and are enclosed by a black outline. They are specified with __ul__ (`-`) syntax.
 
+```
 - Intermediate Level
 - Security Assessment Exercise
 - Pen/Paper, Post-its, Computer Text File
+```
 
 1. Phase 1: Research
 2. Chapter 2
