@@ -34,6 +34,7 @@ The chapter tags provide the phase and chapter numbers and appear in a filled bu
 2. Chapter 2
 ```
 
+
 ## CHAPTER TITLE
 
 The chapter title is the largest text on the page. It appears in the chapter-specific color and is specified with the __h1__ tag (`#`).
@@ -43,11 +44,26 @@ The chapter title is the largest text on the page. It appears in the chapter-spe
 # Working with a community
 ```
 
+### CHAPTER SECTIONS
 
+Chapter sections are the second largest text on the page and are rendered in black. They are specified with the the __h2__ (`##`) syntax.
+
+#### Example:
+```
 ## Working with communities and setting up secure communications
+```
 
-How you conduct research, design, and build with and for communities is one
-of the most foundational parts of human rights centered design. In an HRCD process, you should already be working with a community. This chapter is going to focus on safe and secure ways for you to collaborate with that community (and the next chapter focuses on the different kinds of research you and your collaborators can do together!). HRCD isn’t just about the structure for doing work, it’s how you are doing that work, and how that work can accidentally or inadvertently harm collaborators, users, and community members you work with.
+### BODY TEXT
+
+Body text is rendered in black and doesn't require any markdown. Two returns equals a new paragraph.
+
+#### Example:
+```
+How you conduct research, design, and build with and for communities is one of the most foundational parts of human rights centered design. In an HRCD process, you should already be working with a community. This chapter is going to focus on safe and secure ways for you to collaborate with that community (and the next chapter focuses on the different kinds of research you and your collaborators can do together!). 
+
+HRCD isn’t just about the structure for doing work, it’s how you are doing that work, and how that work can accidentally or inadvertently harm collaborators, users, and community members you work with.
+```
+
 
 ## Centering the community
 
