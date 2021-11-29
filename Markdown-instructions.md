@@ -97,13 +97,13 @@ Exercise headers have a solid background of the chapter-specific color. They are
 
 ## EXERCISE BODY
 
-The exercise body is specified by the __code__ (`\`\`\`) syntax. It has a background of the chapter-specific color and can include paragraph breaks.
+The exercise body is specified by the __code__ (```) syntax. It has a background of the chapter-specific color and can include paragraph breaks.
 
 #### Example:
+````
 ```
-\`\`\`
 Before you start building the tool, platform, or technology, you want to know the people who will be using them. Consider collecting and analyzing information background to render a clear hierarchy visible from your stakeholders and research participants.
 
 This is another paragraph.
-\`\`\`
 ```
+````
