@@ -45,7 +45,7 @@ The chapter title is the largest text on the page. It appears in the chapter-spe
 ```
 
 
-### CHAPTER SECTIONS
+## CHAPTER SECTIONS
 
 Chapter sections are the second largest text on the page and are rendered in black. They are specified with the the __h2__ (`##`) syntax.
 
@@ -55,7 +55,7 @@ Chapter sections are the second largest text on the page and are rendered in bla
 ```
 
 
-### BODY TEXT
+## BODY TEXT
 
 Body text is rendered in black and doesn't require any markdown. Two returns equals a new paragraph.
 
@@ -66,7 +66,8 @@ How you conduct research, design, and build with and for communities is one of t
 HRCD isn’t just about the structure for doing work, it’s how you are doing that work, and how that work can accidentally or inadvertently harm collaborators, users, and community members you work with.
 ```
 
-#### CHAPTER STEPS
+
+## CHAPTER STEPS
 
 The chapter steps are rendered in with a background of the chapter-specific color in the same font size as the chapter sections. They are specified by the __h3__ (`***`) syntax.
 
@@ -76,7 +77,7 @@ The chapter steps are rendered in with a background of the chapter-specific colo
 ```
 
 
-#### IMAGES
+## IMAGES
 
 Images are specified with the standard markdown syntax.
 
@@ -94,6 +95,7 @@ Exercise headers have a solid background of the chapter-specific color. They are
 ```
 #### Exercise 1: Assess how secure your communications are
 ```
+
 
 ## EXERCISE BODY
 
