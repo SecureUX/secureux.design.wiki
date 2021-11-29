@@ -6,7 +6,7 @@ This site uses most of the available markdown language commands to specify diffe
 
 The reading time section at the top of the page is specified by the __h6__ (`######`) tag. You do not need to include the words "READING TIME", just a value like "15-20min".
 
-#### Example
+#### Example:
 ```
 ###### 30-60min
 ```
@@ -16,16 +16,33 @@ The reading time section at the top of the page is specified by the __h6__ (`###
 
 The informational tags provide details about the chapter's level, requirements, etc. which appear above the title and are enclosed by a black outline. They are specified with __ul__ (`-`) syntax.
 
+#### Example:
 ```
 - Intermediate Level
 - Security Assessment Exercise
 - Pen/Paper, Post-its, Computer Text File
 ```
 
+
+## CHAPTER TAGS
+
+The chapter tags provide the phase and chapter numbers and appear in a filled bubble in the chapter's highlight color. They are specified with the __ol__  (`1.`) syntax.
+
+#### Example:
+```
 1. Phase 1: Research
 2. Chapter 2
+```
 
+## CHAPTER TITLE
+
+The chapter title is the largest text on the page. It appears in the chapter-specific color and is specified with the __h1__ tag (`#`).
+
+#### Example:
+```
 # Working with a community
+```
+
 
 ## Working with communities and setting up secure communications
 
