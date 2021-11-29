@@ -69,7 +69,7 @@ HRCD isn’t just about the structure for doing work, it’s how you are doing t
 
 ## CHAPTER STEPS
 
-The chapter steps are rendered in with a background of the chapter-specific color in the same font size as the chapter sections. They are specified by the __h3__ (`***`) syntax.
+The chapter steps are rendered in with a background of the chapter-specific color in the same font size as the chapter sections. They are specified by the __h3__ (`###`) syntax.
 
 #### Example:
 ```
